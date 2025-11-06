@@ -1,0 +1,5 @@
+/workspaces/master-make/build/CMakeFiles/main.dir
+/workspaces/master-make/build/CMakeFiles/run.dir
+/workspaces/master-make/build/CMakeFiles/clean-all.dir
+/workspaces/master-make/build/CMakeFiles/edit_cache.dir
+/workspaces/master-make/build/CMakeFiles/rebuild_cache.dir

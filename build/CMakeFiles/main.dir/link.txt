@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/main.dir/src/main/main.c.o CMakeFiles/main.dir/src/msg/msg.c.o -o main 
